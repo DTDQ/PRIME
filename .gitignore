@@ -1,0 +1,23 @@
+# 凭证 —— 绝对不能提交
+*.env
+*credential*
+.claude/
+
+# 数据（GB 级，需自行拉取，见 README）
+data/
+*.npz
+*.parquet
+*.pt
+
+# 结果与产物
+results/
+snapshots/
+*.png
+*.csv
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/

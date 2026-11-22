@@ -1,0 +1,7 @@
+{
+  "python": "/absolute/path/to/venv/bin/python",
+  "remote": "username@upload-host",
+  "remote_dir": "/absolute/path/to/inbox/prime_output",
+  "ssh_key": "/absolute/path/to/.ssh/id_ed25519_omniprime",
+  "cutoff": "2026-12-25"
+}

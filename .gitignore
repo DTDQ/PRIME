@@ -1,23 +1,42 @@
-# 凭证 —— 绝对不能提交
-*.env
-*credential*
-.claude/
-
-# 数据（GB 级，需自行拉取，见 README）
-data/
+# Local data, models, reports and operational state
+/data/
+/results/
+/outputs/
+/snapshots/
+/_superseded/
+/.claude/
 *.npz
+*.npy
 *.parquet
 *.pt
-
-# 结果与产物
-results/
-snapshots/
-*.png
+*.pth
+*.joblib
+*.pkl
 *.csv
+*.png
+*.pdf
+*.docx
+*.xlsx
+*.zip
+*.skill
 
-# Python
+# Credentials and machine-specific configuration
+.env
+.env.*
+*.env
+*credential*
+*.pem
+*.key
+config/*.local.json
+
+# Python and editor caches
 __pycache__/
 *.py[cod]
+.pytest_cache/
 .ipynb_checkpoints/
 .venv/
 venv/
+.idea/
+.vscode/
+*.log
+.DS_Store

@@ -64,8 +64,22 @@ class SchedulerTests(unittest.TestCase):
             with self.assertRaises(RuntimeError):s.upload_periods([self.weights])
             run.assert_not_called()
     def test_identical_remote_upload_can_resume_local_commit(self):
-        with patch.object(s,'ssh',side_effect=['100',s.sha256(self.weights)+' existing.csv']),patch.object(s,'external_run') as run:
+        with patch.object(s,'ssh',side_effect=['100',s.sha256(self.weights)+' existing.csv','']) as ssh,patch.object(s,'external_run') as run:
             self.assertEqual(s.upload_periods([self.weights]),0);run.assert_not_called()
+            self.assertTrue(ssh.call_args.args[0].startswith('chmod 644 '))
+    def test_publish_sets_reader_permissions_before_csv_becomes_visible(self):
+        with patch.object(s,'ssh',side_effect=['100','','']) as ssh,patch.object(s,'external_run'):
+            self.assertEqual(s.upload_periods([self.weights]),100)
+            command=ssh.call_args.args[0]
+            self.assertIn('chmod 644 ',command)
+            self.assertLess(command.index('chmod 644 '),command.index(' && mv '))
+    def test_receipt_read_error_is_not_treated_as_an_intermediate_success(self):
+        with patch.object(s,'ssh',return_value='101\n最新日期: 2026-10-20\n错误:\n  - weights_20261117.csv: Permission denied\n提示:\n  无'),patch.object(s.time,'sleep') as sleep:
+            with self.assertRaises(RuntimeError):s.wait_for_receipt(100,'2026-11-17')
+            sleep.assert_not_called()
+    def test_repaired_existing_upload_waits_past_its_stale_error_receipt(self):
+        with patch.object(s,'ssh',side_effect=['101\n错误:\n  - Permission denied','102\n日期: 2026-11-17\n错误: 无']),patch.object(s.time,'sleep'):
+            self.assertIn('2026-11-17',s.wait_for_receipt(0,'2026-11-17'))
     def wrapper(self,status,args=()):
         fake=self.root/'fake-python';fake.write_text(f'#!/bin/sh\nexit {status}\n');fake.chmod(0o700)
         env=os.environ.copy();env.update(OMNIPRIME_PROJECT=str(self.root),OMNIPRIME_PYTHON=str(fake),OMNIPRIME_STOP_FILE=str(self.root/'STOPPED'),OMNIPRIME_ALARM_FILE=str(self.root/'alarm.txt'))

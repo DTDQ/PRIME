@@ -332,6 +332,9 @@ def upload_periods(files: list[Path]) -> int:
         if existing:
             if existing.split()[0] != sha256(path):
                 raise RuntimeError(f'refusing to overwrite a different remote period: {path.name}')
+            # Local umask is private (077), but the platform ingests these files
+            # under a separate account. Repair permissions when resuming too.
+            ssh(f'chmod 644 {shlex.quote(target)}', capture=False)
             log(f'remote period already identical: {path.name}')
             continue
         temp = f"_{path.name}.upload"
@@ -342,7 +345,7 @@ def upload_periods(files: list[Path]) -> int:
         # local commit. Identical files plus a clean receipt permit recovery.
         return 0
     moves = " && ".join(
-        f"test ! -e {shlex.quote(REMOTE_DIR+'/'+name)} && mv {shlex.quote(REMOTE_DIR+'/'+temp)} {shlex.quote(REMOTE_DIR+'/'+name)}"
+        f"chmod 644 {shlex.quote(REMOTE_DIR+'/'+temp)} && test ! -e {shlex.quote(REMOTE_DIR+'/'+name)} && mv {shlex.quote(REMOTE_DIR+'/'+temp)} {shlex.quote(REMOTE_DIR+'/'+name)}"
         for temp, name in remote_temps
     )
     ssh(moves, capture=False)
@@ -359,11 +362,20 @@ def wait_for_receipt(before: int, latest: str) -> str:
         stamp = int(lines[0]) if lines else 0
         if stamp > before:
             receipt = "\n".join(lines[1:])
-            if latest in receipt:
+            if '错误:' in receipt and not re.search(r"错误:\s*无", receipt):
+                if before == 0:
+                    # Identical-file recovery may just have repaired permissions.
+                    # Give the platform one fresh inspection before judging it.
+                    before = stamp
+                    log('waiting for a fresh receipt after repairing an existing upload')
+                else:
+                    raise RuntimeError(f"platform receipt contains errors:\n{receipt}")
+            elif latest in receipt:
                 if not re.search(r"错误:\s*无", receipt):
                     raise RuntimeError(f"platform receipt contains errors:\n{receipt}")
                 return receipt
-            log('received an intermediate receipt; waiting for the latest period')
+            else:
+                log('received an intermediate receipt; waiting for the latest period')
         if attempt < 30:
             log(f"waiting for platform receipt ({attempt + 1}/30)")
             time.sleep(20)

@@ -26,8 +26,10 @@
 | `scripts/export_ext16_rankings.py` | 现用实验的排名与持仓导出 |
 | `tests/` | 调度日期、补数边界、重试和上传保护的回归测试 |
 | `config/omniprime.example.json` | 不含账号密钥的本地配置示例 |
+| `research/` | 历史中性化实验、报告、图表与 Excel 计算过程源码及去重清单 |
+| `scripts/restore_research_code.py` | 校验归档源码并恢复到原 `outputs/*/code/` 运行位置 |
 
-`data/`、`results/`、`outputs/`、`.claude/`、模型、原始 Word/PDF 及交付压缩包都不提交到 Git。近期报告、图表和能量分析保存在原来的 `outputs/` 路径。
+`data/`、`results/`、`outputs/`、`.claude/`、模型、原始 Word/PDF 及交付压缩包都不提交到 Git。研究源码已单独归档到 [research/](research/README.md)，运行时恢复到原 `outputs/` 路径；数据和交付文件仍需另外备份。克隆 GitHub 仓库不会恢复被忽略的本地资产。
 
 ## 环境与数据
 

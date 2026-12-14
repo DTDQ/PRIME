@@ -1,0 +1,512 @@
+{
+  "version": 1,
+  "description": "Historical research source only; outputs/data/models/source_reference are separate local assets. Restore source paths before running.",
+  "workflows": [
+    "excess_return_two_year_example",
+    "four_charts_excel_plotdata_20261030",
+    "prime_output_202608_202610_bundle",
+    "report_experiments_20261031",
+    "report_experiments_20261031_wordstyle",
+    "report_original3p27_20261030",
+    "report_top100_neutral_update_20261030",
+    "report_top100_size_only_update_20261030",
+    "top100_guardian_neutral_cumulative_excess_20261030",
+    "top100_guardian_size_only_20261030",
+    "top100_guardian_then_neutral_20261030",
+    "top100_size_distribution_process_20261030",
+    "top100_size_industry_neutral_20261030",
+    "zz1000_2025_excess_reconciliation_20261030"
+  ],
+  "files": [
+    {
+      "workflow": "excess_return_two_year_example",
+      "source": "research/workflows/excess_return_two_year_example/build_pdf.py",
+      "destination": "outputs/excess_return_two_year_example/code/build_pdf.py",
+      "sha256": "dc8b86a74d633d498b6b889d0f4456c2a6509ab45457c3b08575b5937d904f09",
+      "size_bytes": 10912
+    },
+    {
+      "workflow": "four_charts_excel_plotdata_20261030",
+      "source": "research/workflows/four_charts_excel_plotdata_20261030/export_plotdata.py",
+      "destination": "outputs/four_charts_excel_plotdata_20261030/code/export_plotdata.py",
+      "sha256": "6ea562e4535a53ddd626123b2183cef3721aeab845d06bb47fd7d57127efea2b",
+      "size_bytes": 20581
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "research/workflows/prime_output_202608_202610_bundle/calc_excess_winda.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/calc_excess_winda.py",
+      "sha256": "40fdd41e725585486fdf4e681625427e44dfc5b8b6cb1cacc0502e610ddd6d82",
+      "size_bytes": 6106
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/infer_ext16_2101.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/infer_ext16_2101.py",
+      "sha256": "e03d03fb768f1cc7653ae5320b24c34eecb4df0a572ee356abc4732dfe037f29",
+      "size_bytes": 20624
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/__init__.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/__init__.py",
+      "sha256": "477ff3e985621318209991084f52b89e0f136f5b43a93e69aa46f56060192892",
+      "size_bytes": 1367
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/config.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/config.py",
+      "sha256": "138db434301243b4b283516b36f7c29982e5c42834cd7c6e549241f320462dac",
+      "size_bytes": 16494
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/data.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/data.py",
+      "sha256": "68210e606588ab1eab21b9fde6ab8026c84349a557740a844fc22af9a2db255e",
+      "size_bytes": 6310
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/features.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/features.py",
+      "sha256": "d05b46d7a67dddbb553a25958bcb63f368404194ad2f17e26b11e7030c78e57c",
+      "size_bytes": 10525
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/guardian.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/guardian.py",
+      "sha256": "ea9dcc7c21c0d463765f09a4fca3232191f197cf7fd7d524070ec3b27e692e07",
+      "size_bytes": 5570
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/losses.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/losses.py",
+      "sha256": "01bad01ff16db5c6f302cb1c08552f1de3bcd06bf3a3828b3b75a87a2705378b",
+      "size_bytes": 8501
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/metrics.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/metrics.py",
+      "sha256": "ebd2650a13ec576fea25ed2a12dd9af574ceae757bbeaa2fd4a7f71da651e5de",
+      "size_bytes": 5645
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/model.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/model.py",
+      "sha256": "76552ff10c12ebbed57415d005480befa652b89434fae5ed9f8a572497e856c1",
+      "size_bytes": 16264
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/train.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/train.py",
+      "sha256": "3a5a4472a7e8bb2bb7cc01bf1963c00168ead41fd29045a67b0dfb31a3531af8",
+      "size_bytes": 6248
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "prime/universe.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/prime/universe.py",
+      "sha256": "cc84ceb6401894b7ea99c2698958e241de86c125d3c886821fdc0dde40f04267",
+      "size_bytes": 7251
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/build_prime_panel.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/build_prime_panel.py",
+      "sha256": "1e7442533aec2ac2f6dcd7e5008203f1c27051234617353a168836855deef8cf",
+      "size_bytes": 9028
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/extend_panel.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/extend_panel.py",
+      "sha256": "9e9046d70fea21dbef4ba0f4c28f1bf8ba3304bba1587f044226eaabc9d530fd",
+      "size_bytes": 7422
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/fetch_backfill.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/fetch_backfill.py",
+      "sha256": "2161059325b0e0bf18273443b2359a1347c6d953514fddf25da9b3a9528456ea",
+      "size_bytes": 4463
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/fetch_macro.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/fetch_macro.py",
+      "sha256": "f3f1676f564121a2eb6805dc785a78849876ba6154884f53323fca8a02f7d755",
+      "size_bytes": 5596
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/fetch_panel.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/fetch_panel.py",
+      "sha256": "c82c5d6f566904b2af64904a57ff4bd991fad83652441c70a38e76c9b1e3b13f",
+      "size_bytes": 9248
+    },
+    {
+      "workflow": "prime_output_202608_202610_bundle",
+      "source": "scripts/walkforward.py",
+      "destination": "outputs/prime_output_202608_202610_bundle/code/scripts/walkforward.py",
+      "sha256": "dcc7150ac0773c69917fb5e88cfc975efa68793da5e82ea2964084764e3c6970",
+      "size_bytes": 27004
+    },
+    {
+      "workflow": "report_experiments_20261031",
+      "source": "research/workflows/report_experiments_20261031/build_accounts.py",
+      "destination": "outputs/report_experiments_20261031/code/build_accounts.py",
+      "sha256": "d2a0480e7e7f718e3edd33c68e6d6c79755b62b3cddfbdeed0ae6995f5c86d87",
+      "size_bytes": 10357
+    },
+    {
+      "workflow": "report_experiments_20261031",
+      "source": "research/workflows/report_experiments_20261031/build_diagnostics.py",
+      "destination": "outputs/report_experiments_20261031/code/build_diagnostics.py",
+      "sha256": "8a8720b544bcc737e6ce885f011b114a2d53b460235e2c20debc5155dfcd5b19",
+      "size_bytes": 10608
+    },
+    {
+      "workflow": "report_experiments_20261031",
+      "source": "research/workflows/report_experiments_20261031/render_report.py",
+      "destination": "outputs/report_experiments_20261031/code/render_report.py",
+      "sha256": "3de46ac59255986342c7d72273b115ea116812f8211cab6407bba1dcc9365be3",
+      "size_bytes": 34777
+    },
+    {
+      "workflow": "report_experiments_20261031",
+      "source": "research/workflows/report_experiments_20261031/requirements-render.txt",
+      "destination": "outputs/report_experiments_20261031/code/requirements-render.txt",
+      "sha256": "16597ed5337f75b32c7674b4923d5f763f8f81ad64f9e2793b62b1bf944e4319",
+      "size_bytes": 96
+    },
+    {
+      "workflow": "report_experiments_20261031",
+      "source": "research/workflows/report_experiments_20261031/validate_delivery.py",
+      "destination": "outputs/report_experiments_20261031/code/validate_delivery.py",
+      "sha256": "21be30dac60320a00d30a2406c5ad8b1a5ccf115cdde9811da78d7bc1e7d6b7d",
+      "size_bytes": 5550
+    },
+    {
+      "workflow": "report_experiments_20261031_wordstyle",
+      "source": "research/workflows/report_experiments_20261031_wordstyle/requirements-render.txt",
+      "destination": "outputs/report_experiments_20261031_wordstyle/code/requirements-render.txt",
+      "sha256": "c4488927d6f76e1352126f505444eafee2760f7337e67bed41d311cf255b2bd9",
+      "size_bytes": 94
+    },
+    {
+      "workflow": "report_experiments_20261031_wordstyle",
+      "source": "research/workflows/report_experiments_20261031_wordstyle/restyle_figures.py",
+      "destination": "outputs/report_experiments_20261031_wordstyle/code/restyle_figures.py",
+      "sha256": "7c442049bbc9ab341090dacbc5a6a8ac616d1908194c7adb4d957d1bc77dc7bc",
+      "size_bytes": 32502
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/build_period_results.py",
+      "destination": "outputs/report_original3p27_20261030/code/build_period_results.py",
+      "sha256": "6484b361793aea8c9ac2a879cd866186af30d438bd3f1edcf8dbc4a541579ecb",
+      "size_bytes": 12117
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/build_tables.py",
+      "destination": "outputs/report_original3p27_20261030/code/build_tables.py",
+      "sha256": "7f5a0626384d9d39b39976d0931df9a65540bf2b41a745c49fc553c482fa189b",
+      "size_bytes": 13545
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/fetch_extension_prices.py",
+      "destination": "outputs/report_original3p27_20261030/code/fetch_extension_prices.py",
+      "sha256": "a7a69916042c8e8ede12730ba798e2ecd0d886c443894f12542ea02b3373fa5a",
+      "size_bytes": 2418
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/render_wordstyle.py",
+      "destination": "outputs/report_original3p27_20261030/code/render_wordstyle.py",
+      "sha256": "876809e1d7654606322fae349ea11d0e6844167cbf5aaf3b401fb934a1247c7a",
+      "size_bytes": 31266
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/requirements-render.txt",
+      "destination": "outputs/report_original3p27_20261030/code/requirements-render.txt",
+      "sha256": "d21091d919199b31ac101c16f36f9a2196f833bc357055fa9a341d65790994cc",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "report_original3p27_20261030",
+      "source": "research/workflows/report_original3p27_20261030/validate_delivery.py",
+      "destination": "outputs/report_original3p27_20261030/code/validate_delivery.py",
+      "sha256": "c795729cf89cec81c45f90dac114b9a3bbb6c691dc9ef208b9be26eabb159524",
+      "size_bytes": 13458
+    },
+    {
+      "workflow": "report_top100_neutral_update_20261030",
+      "source": "research/workflows/report_top100_neutral_update_20261030/build_update.py",
+      "destination": "outputs/report_top100_neutral_update_20261030/code/build_update.py",
+      "sha256": "b6c4986ac80f72710f7ff83104d0d9af86488c179d7e996fb871b80ddd76b70e",
+      "size_bytes": 21685
+    },
+    {
+      "workflow": "report_top100_neutral_update_20261030",
+      "source": "research/workflows/report_original3p27_20261030/requirements-render.txt",
+      "destination": "outputs/report_top100_neutral_update_20261030/code/requirements.txt",
+      "sha256": "d21091d919199b31ac101c16f36f9a2196f833bc357055fa9a341d65790994cc",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "report_top100_neutral_update_20261030",
+      "source": "research/workflows/report_top100_neutral_update_20261030/validate_update.py",
+      "destination": "outputs/report_top100_neutral_update_20261030/code/validate_update.py",
+      "sha256": "8237b327aa2b146bbd47a231fc2c42bfac01a148d494644848f2677e5f2a1d13",
+      "size_bytes": 8796
+    },
+    {
+      "workflow": "report_top100_neutral_update_20261030",
+      "source": "research/workflows/report_top100_neutral_update_20261030/wordstyle_plotting.py",
+      "destination": "outputs/report_top100_neutral_update_20261030/code/wordstyle_plotting.py",
+      "sha256": "3ef00614e7166b4884064f7a102c5ee339faef1d349c5183c651191f1418c2d8",
+      "size_bytes": 15102
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_top100_size_only_update_20261030/build_top100_pack.py",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/build_top100_pack.py",
+      "sha256": "03347a0b08baaf62d3b4f111f223163092ceec79116e34504efe3a41a789755c",
+      "size_bytes": 9923
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_top100_size_only_update_20261030/build_update.py",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/build_update.py",
+      "sha256": "be9ba4947045206f7e98176e1295696ad909b0297a4066e6c6c7a26b455fffef",
+      "size_bytes": 22959
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_original3p27_20261030/requirements-render.txt",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/requirements.txt",
+      "sha256": "d21091d919199b31ac101c16f36f9a2196f833bc357055fa9a341d65790994cc",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_top100_size_only_update_20261030/validate_top100_pack.py",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/validate_top100_pack.py",
+      "sha256": "ec9b0808672b004a8d28532e394f42bbcdeda8a65b451e928df2294df14500fd",
+      "size_bytes": 6092
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_top100_size_only_update_20261030/validate_update.py",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/validate_update.py",
+      "sha256": "f56b900527adfa44c8df3553a2696b2cf80daa6adfb43f2712980e7b34e6a6af",
+      "size_bytes": 8803
+    },
+    {
+      "workflow": "report_top100_size_only_update_20261030",
+      "source": "research/workflows/report_top100_neutral_update_20261030/wordstyle_plotting.py",
+      "destination": "outputs/report_top100_size_only_update_20261030/code/wordstyle_plotting.py",
+      "sha256": "3ef00614e7166b4884064f7a102c5ee339faef1d349c5183c651191f1418c2d8",
+      "size_bytes": 15102
+    },
+    {
+      "workflow": "top100_guardian_neutral_cumulative_excess_20261030",
+      "source": "research/workflows/top100_guardian_neutral_cumulative_excess_20261030/plot_cumulative_excess.py",
+      "destination": "outputs/top100_guardian_neutral_cumulative_excess_20261030/code/plot_cumulative_excess.py",
+      "sha256": "4f438e473aca0359e6e919f2bb87c28f5b0af7c10f2f15c7565dc66897cd838d",
+      "size_bytes": 6321
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/README.txt",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/README.txt",
+      "sha256": "d1b499f7fdaaab7835879095accf6ab2f77a6bdcdf1304e1b631380c30976f39",
+      "size_bytes": 577
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/build_report.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/build_report.py",
+      "sha256": "247188d7ce78401231404ff6a74bfa4bb48b41b5274e7a1c96448caf3aedc2b5",
+      "size_bytes": 16980
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/common.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/common.py",
+      "sha256": "1f9c8cc3e461778fdc501883e01bc30c546459f99f8b51be1f048d9337ed191f",
+      "size_bytes": 1623
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/plot_excess.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/plot_excess.py",
+      "sha256": "25edff19f3c4de784b11ae0007c52225d3dd1f1c5f9d0b622f956064a0010139",
+      "size_bytes": 2208
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/plot_helpers.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/plot_helpers.py",
+      "sha256": "fb8a9b027758296f228442c9c93c797bcd4edd95a9e39d673561b697505c324f",
+      "size_bytes": 4003
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/report_notes.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/report_notes.py",
+      "sha256": "be2f8f3e97deb9aa12396f258d4985926eb504ddd722c2737c35dca4123bb75a",
+      "size_bytes": 6638
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/requirements.txt",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/requirements.txt",
+      "sha256": "e7b25892ae2e1e88b0c8530296197ca8cd37e756d7cbc3912146733963e57218",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/run_experiment.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/run_experiment.py",
+      "sha256": "02bbb81779c67daed21c4d530e6d2ea2d5f518762ea030df3e78c24936704ad0",
+      "size_bytes": 13191
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/validate.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/validate.py",
+      "sha256": "247becc1c3e8181929211e63982255c6327be5e9188583429ad570fdcd11aa4d",
+      "size_bytes": 6893
+    },
+    {
+      "workflow": "top100_guardian_size_only_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/validate_delivery.py",
+      "destination": "outputs/top100_guardian_size_only_20261030/code/validate_delivery.py",
+      "sha256": "33dc5aacd6f7e30b1cfbfd1b9e1710eb16ae707aeec81f718c0c3758a477e523",
+      "size_bytes": 5066
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/README.txt",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/README.txt",
+      "sha256": "a835b31c3a2fba3e20d338508a0073966dbbd512ef44103ed496688a58fab566",
+      "size_bytes": 395
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/build_report.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/build_report.py",
+      "sha256": "0fea05b0b3b41b77a002937bdb406139efe66845b255f73f1b20bac8a68e7449",
+      "size_bytes": 23467
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/common.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/common.py",
+      "sha256": "f2f7f1b37b344a7c2f1f308ba57c23810f775ddb5cfc0441494270689453f8b7",
+      "size_bytes": 2930
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/plot_helpers.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/plot_helpers.py",
+      "sha256": "fb8a9b027758296f228442c9c93c797bcd4edd95a9e39d673561b697505c324f",
+      "size_bytes": 4003
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_size_only_20261030/requirements.txt",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/requirements.txt",
+      "sha256": "e7b25892ae2e1e88b0c8530296197ca8cd37e756d7cbc3912146733963e57218",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/run_experiment.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/run_experiment.py",
+      "sha256": "34c49095cbf6ff2cd2af63f2a42e67d4c7b3a39dcc3575434e5b04f445515af5",
+      "size_bytes": 11173
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/validate.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/validate.py",
+      "sha256": "2217edfa6d764ca8df5c4c07bda0c279371b477bf4b20582b97fbd2c03398e85",
+      "size_bytes": 6662
+    },
+    {
+      "workflow": "top100_guardian_then_neutral_20261030",
+      "source": "research/workflows/top100_guardian_then_neutral_20261030/validate_delivery.py",
+      "destination": "outputs/top100_guardian_then_neutral_20261030/code/validate_delivery.py",
+      "sha256": "cb07d97f75c205f4d06ce3dba8858b7ff2a93cb481ae1f026607ed2a6bda0c5e",
+      "size_bytes": 3940
+    },
+    {
+      "workflow": "top100_size_distribution_process_20261030",
+      "source": "research/workflows/top100_size_distribution_process_20261030/build_process.py",
+      "destination": "outputs/top100_size_distribution_process_20261030/code/build_process.py",
+      "sha256": "3353071928bfd476c2f10e42eb267c4a4a54f9aa08d6926a3d17213d8acac3e2",
+      "size_bytes": 28672
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/top100_size_industry_neutral_20261030/build_report.py",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/build_report.py",
+      "sha256": "9e7ddd73df8b3340cbf9380daa0c8c2525ecf958447fefa5e6703b87a88a1575",
+      "size_bytes": 27615
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/top100_size_industry_neutral_20261030/fetch_flagged_snapshots.py",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/fetch_flagged_snapshots.py",
+      "sha256": "5d23b868f25860c2808122c4dc3c645331f9daa32cd90d97ad1fc7ce145c02fc",
+      "size_bytes": 1193
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/top100_size_industry_neutral_20261030/prepare_inputs.py",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/prepare_inputs.py",
+      "sha256": "9fcd8eef773fc945193cc6ac06d53c47201be9807b4fc6780427b775181443e1",
+      "size_bytes": 7567
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/report_original3p27_20261030/requirements-render.txt",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/requirements.txt",
+      "sha256": "d21091d919199b31ac101c16f36f9a2196f833bc357055fa9a341d65790994cc",
+      "size_bytes": 140
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/top100_size_industry_neutral_20261030/run_experiment.py",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/run_experiment.py",
+      "sha256": "3bf348d806f3b1dc5184890f8455667ece9bf991a0392523cf9d36b1bbab8a74",
+      "size_bytes": 13103
+    },
+    {
+      "workflow": "top100_size_industry_neutral_20261030",
+      "source": "research/workflows/top100_size_industry_neutral_20261030/validate_delivery.py",
+      "destination": "outputs/top100_size_industry_neutral_20261030/code/validate_delivery.py",
+      "sha256": "ed382f8b3591844260dd634250b059ac61af432712614e00129e92df3858ebde",
+      "size_bytes": 9352
+    },
+    {
+      "workflow": "zz1000_2025_excess_reconciliation_20261030",
+      "source": "research/workflows/zz1000_2025_excess_reconciliation_20261030/reconcile.py",
+      "destination": "outputs/zz1000_2025_excess_reconciliation_20261030/code/reconcile.py",
+      "sha256": "2869e3bec241b4343f4c36699c74f2abc3d2fe95f185115821fb6b64d08b78f3",
+      "size_bytes": 8042
+    }
+  ]
+}
